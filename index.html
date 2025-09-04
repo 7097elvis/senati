@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENATI - Acceder</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .logo-placeholder {
+            width: 300px;
+            height: 60px;
+            border: 2px dashed #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+            background: rgba(255,255,255,0.5);
+        }
+
+        .login-box {
+            background: white;
+            width: 400px;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-field {
+            width: 100%;
+            height: 40px;
+            border: 1px solid #ccc;
+            padding: 0 10px 0 35px;
+            font-size: 14px;
+            background: #fafafa;
+            position: relative;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: #4285f4;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .icon {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 16px;
+            height: 16px;
+            background-size: contain;
+            z-index: 1;
+        }
+
+        .user-icon {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23999' viewBox='0 0 24 24'%3E%3Cpath d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/%3E%3C/svg%3E");
+        }
+
+        .lock-icon {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23999' viewBox='0 0 24 24'%3E%3Cpath d='M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6z'/%3E%3C/svg%3E");
+        }
+
+        .forgot-password {
+            font-size: 13px;
+            color: #666;
+            margin: 15px 0;
+        }
+
+        .forgot-password a {
+            color: #4285f4;
+            text-decoration: none;
+        }
+
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+
+        .checkbox {
+            width: 14px;
+            height: 14px;
+            margin-right: 8px;
+        }
+
+        .continue-btn {
+            background: #4285f4;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+
+        .continue-btn:hover {
+            background: #3367d6;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <img src="img/senati.svg" alt="SENATI" class="logo-img">
+    </div>
+
+    <div class="login-box">
+        <h1 class="title">Acceder</h1>
+        
+        <form>
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <div class="icon user-icon"></div>
+                    <input type="text" class="input-field" placeholder="Nombre de usuario">
+                </div>
+            </div>
+            
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <div class="icon lock-icon"></div>
+                    <input type="password" class="input-field" placeholder="Contraseña">
+                </div>
+            </div>
+            
+            <div class="forgot-password">
+                ¿Olvidó su <a href="#">Contraseña</a> ?
+            </div>
+            
+            <div class="checkbox-container">
+                <input type="checkbox" class="checkbox" id="remember">
+                <label for="remember">Recordarme en esta computadora</label>
+            </div>
+            
+            <button type="submit" class="continue-btn">Continuar</button>
+        </form>
+    </div>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Formulario enviado');
+        });
+    </script>
+</body>
+</html>
